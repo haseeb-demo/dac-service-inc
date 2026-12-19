@@ -1,0 +1,83 @@
+{
+  "longitude": -119.7988199,
+  "input_id": "ef981bad-d3a0-481b-804b-5599ce7d82db",
+  "link": "https://www.google.com/maps/place/Dac+Service+Inc/data=!4m7!3m6!1s0x809460a36253c96b:0xec7108a3bf99aca5!8m2!3d36.7379543!4d-119.7988199!16s%2Fg%2F1tcx1s3_!19sChIJa8lTYqNglIARpayZv6MIcew?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17037408364706507941",
+  "title": "Dac Service Inc",
+  "categories": [
+    "Air conditioning contractor"
+  ],
+  "category": "Air conditioning contractor",
+  "address": "1560 H St, Fresno, CA 93721",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 237-3998",
+  "plus_code": "P6Q2+5F Fresno, California",
+  "review_count": 1,
+  "review_rating": 3,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7379543,
+  "longtitude": -119.7988199,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lWuXGYmMK8CEPN14mCafvA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=226.32439&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x809460a36253c96b:0xec7108a3bf99aca5",
+  "street_view_url": "",
+  "place_id": "ChIJa8lTYqNglIARpayZv6MIcew",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Dac Service Inc (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Downtown",
+    "street": "1560 H St",
+    "city": "Fresno",
+    "postal_code": "93721",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Francisco Saldivar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVVRIaQaqmTGXFTvc5pcmZpg7CvZHFuNdLtvNxTtJW1fZIsUA4R=s120-c-rp-mo-ba12-br100",
+      "Rating": 3,
+      "Description": "",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNFOHY2WHlBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 3,
+      "author_url": "https://www.google.com/maps/contrib/115860623182691171898/reviews?hl=en-US",
+      "posted_at_unix_micros": 1560672389637303,
+      "updated_at_unix_micros": 1560672389637303,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2019-06-16T08:06:29.637303Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
